@@ -39,6 +39,17 @@ class DeckCheckerTest {
     }
 
     @Test
+    @DisplayName("valid deck: card names containing commas")
+    void isValidDeck_shouldReturnTrue_whenCardNamesContainCommas() {
+        String deck = formatDeckEntry(98, "Plains") + ", "
+                + formatDeckEntry(1, "Tarmogoyf, Guest") + ", "
+                + formatDeckEntry(1, "Sol Ring");
+
+        // 100 cards total, singleton rule for non-basic land holds, and basic land exception applies
+        assertTrue(DeckChecker.isValidDeck(deck));
+    }
+
+    @Test
     @DisplayName("invalid deck: wrong size")
     void isValidDeck_shouldReturnFalse_whenSizeIsNot100() {
         String deck = formatDeckEntry(60, "Swamp") + ", " + formatDeckEntry(1, "Dark Ritual");
