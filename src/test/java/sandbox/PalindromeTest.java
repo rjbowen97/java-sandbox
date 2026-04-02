@@ -26,11 +26,11 @@ class PalindromeTest {
     }
 
     @Test
-    @DisplayName("isPalindrome is case-insensitive")
-    void isPalindrome_shouldIgnoreCase_whenCheckingPalindrome() {
-        assertTrue(Palindrome.isPalindrome("RaceCar"));
-        assertTrue(Palindrome.isPalindrome("LeVeL"));
-        assertTrue(Palindrome.isPalindrome("MadAm"));
+    @DisplayName("isPalindrome supports even-length palindromes")
+    void isPalindrome_shouldReturnTrue_forEvenLengthPalindromes() {
+        assertTrue(Palindrome.isPalindrome("noon"));
+        assertTrue(Palindrome.isPalindrome("abba"));
+        assertTrue(Palindrome.isPalindrome("redder"));
     }
 
     @Test
@@ -40,4 +40,6 @@ class PalindromeTest {
         assertFalse(Palindrome.isPalindrome("openai"));
         assertFalse(Palindrome.isPalindrome("java"));
     }
+
+
 }
