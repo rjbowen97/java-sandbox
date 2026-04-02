@@ -1,0 +1,48 @@
+# Maven
+/target/
+**/target/
+!**/target/.gitkeep
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated sources
+/generated-sources/
+
+# Build artifacts
+*.class
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+out/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+
+# Others
+hs_err_pid*
