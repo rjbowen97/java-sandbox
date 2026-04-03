@@ -2,9 +2,9 @@
   "name": "java-sandbox",
   "image": "mcr.microsoft.com/devcontainers/java",
   "features": {
-     "ghcr.io/devcontainers/features/java:1": {
-        "version": "none",
-        "installMaven": "true"
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true"
     }
   },
   "customizations": {
@@ -12,7 +12,10 @@
       "extensions": [
         "vscjava.vscode-java-pack",
         "vscjava.vscode-maven"
-      ]
+      ],
+      "settings": {
+        "java.format.settings.url": "/workspaces/java-sandbox/javaFormatSettings.xml"
+      }
     }
   },
   "postCreateCommand": "mvn -q -DskipTests compile",

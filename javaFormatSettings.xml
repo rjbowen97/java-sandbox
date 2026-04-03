@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<profiles version="13">
+    <profile kind="CodeFormatterProfile" name="NoLineWrapProfile" version="13">
+        <setting id="org.eclipse.jdt.core.formatter.lineSplit" value="9999"/>
+        
+        <setting id="org.eclipse.jdt.core.formatter.join_wrapped_lines" value="false"/>
+    </profile>
+</profiles>
